@@ -9,6 +9,20 @@ MemoryOS turns a company's documents, decisions, and history into evidence-backe
 
 ---
 
+## Try the Live Demo
+
+No setup needed. Open **https://memorysaas-qjg3.vercel.app** and:
+
+1. Sign in with Google or with an email one-time code.
+2. Choose **Individual** (just you) or **Company** (team workspace).
+3. Go to **Documents** and upload a PDF, DOCX, TXT, or spreadsheet.
+4. Go to **Ask Memory** and ask a question about it. The answer comes with sources.
+5. Try **Decisions**, **Root Cause**, **What Changed**, and **Executive Intelligence** to see the analysis features.
+
+The demo runs on free-tier services, so the first request after a quiet period can be slow.
+
+---
+
 ## Features
 
 | Area | Feature | What it does |
@@ -101,7 +115,12 @@ Decisions worth calling out:
 
 ---
 
-## Getting Started
+## Run It Locally (for developers)
+
+You only need this section if you want to run your own copy. To just use the app, see **Try the Live Demo** above.
+
+<details>
+<summary>Show setup instructions</summary>
 
 ### Prerequisites
 
@@ -143,11 +162,13 @@ Create the tables listed under **Data Model** in your Supabase project. Create a
 npm run dev
 ```
 
-Open http://localhost:3000.
+Open http://localhost:3000 in your browser.
 
 ### Auth setup
 
 In Supabase, enable the Google provider and add your site URL and `/auth/exchange` to the allowed redirect URLs. Email OTP uses Supabase's built-in email, whose template can be customized in the dashboard.
+
+</details>
 
 ---
 
